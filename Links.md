@@ -1,0 +1,20 @@
+- Fonti ufficiali
+  - http://www.senato.it/service/PDF/PDFServer/DF/356433.pdf
+  - http://presidenza.governo.it/USRI/confessioni/norme/dl_122_1993.pdf
+  - https://www.gazzettaufficiale.it/eli/id/1993/04/27/093G0187/sg
+  - http://www.senato.it/leg/18/BGT/Schede/Ddliter/53457.htm
+    - http://www.senato.it/leg/18/BGT/Schede/FascicoloSchedeDDL/ebook/53457.pdf
+- Codici
+  - https://www.altalex.com/documents/news/2014/10/28/dei-delitti-contro-la-persona
+  - https://www.brocardi.it/codice-penale/libro-secondo/titolo-xii/capo-iii/sezione-i-bis/art604ter.html
+- Articoli giornalistici
+  - https://www.ilsole24ore.com/art/omofobia-cosa-c-e-scritto-ddl-centrodestra-di-governo-dall-aggravante-speciale-limiti-bilanciamento-le-attenuanti-AER9LXG
+  - https://www.lastampa.it/politica/2021/05/05/news/ddl-zan-cosa-prevede-e-perche-e-tanto-discusso-1.40234783
+  - https://www.money.it/cos-e-ddl-zan-cosa-prevede-significato-testo-completo#reato
+  - fake news: https://twitter.com/WhrcN/status/1377165616545636354 (OPPDATERING #strl185)
+    - https://27esimaora.corriere.it/21_aprile_15/perche-femministe-chiedono-stralciare-l-identita-genere-ddl-zan-f5cdf2f6-9dc7-11eb-a55a-be49eedc613c.shtml
+- Forums (forum/portale giustizia)
+  - https://forum.laleggepertutti.it
+  - http://www.unionegiovaniavvocati.it
+  - Abandoned: http://www.overlex.com/forum.asp?board=discussioni
+  - Inexact theme: https://connect.gt/category/54/consulenza-legale
